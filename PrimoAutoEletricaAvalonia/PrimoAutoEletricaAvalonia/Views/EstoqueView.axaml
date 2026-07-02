@@ -1,0 +1,11 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="PrimoAutoEletricaAvalonia.Views.EstoqueView">
+    <StackPanel Margin="24" Spacing="10">
+        <TextBlock Text="Estoque" FontSize="20" FontWeight="Bold"/>
+        <TextBlock Text="Módulo inicial de estoque em migração para Linux." TextWrapping="Wrap"/>
+        <TextBlock Text="• Cadastro de produtos"/>
+        <TextBlock Text="• Controle de estoque"/>
+        <TextBlock Text="• Movimentações básicas"/>
+    </StackPanel>
+</UserControl>

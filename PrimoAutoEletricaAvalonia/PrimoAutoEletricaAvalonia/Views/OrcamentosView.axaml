@@ -1,0 +1,11 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="PrimoAutoEletricaAvalonia.Views.OrcamentosView">
+    <StackPanel Margin="24" Spacing="10">
+        <TextBlock Text="Orçamentos" FontSize="20" FontWeight="Bold"/>
+        <TextBlock Text="Módulo inicial de orçamentos em migração para Linux." TextWrapping="Wrap"/>
+        <TextBlock Text="• Criação de orçamento"/>
+        <TextBlock Text="• Conversão para venda"/>
+        <TextBlock Text="• Histórico de negociações"/>
+    </StackPanel>
+</UserControl>

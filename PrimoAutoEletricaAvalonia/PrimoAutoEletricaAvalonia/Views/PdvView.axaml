@@ -1,0 +1,22 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="PrimoAutoEletricaAvalonia.Views.PdvView">
+    <Grid Margin="24" RowDefinitions="Auto,*" RowSpacing="18">
+        <Border Padding="20" CornerRadius="12" Background="#f3f4f6">
+            <StackPanel Spacing="8">
+                <TextBlock Text="PDV" FontSize="22" FontWeight="Bold"/>
+                <TextBlock Text="Módulo em migração para Linux" TextWrapping="Wrap"/>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="1" Padding="20" CornerRadius="12" Background="#111827">
+            <StackPanel Spacing="12">
+                <TextBlock Text="Operações disponíveis" FontSize="18" FontWeight="SemiBold" Foreground="White"/>
+                <TextBlock Text="• Abrir caixa" Foreground="#d1d5db"/>
+                <TextBlock Text="• Adicionar produto" Foreground="#d1d5db"/>
+                <TextBlock Text="• Finalizar venda" Foreground="#d1d5db"/>
+                <Button Content="Simular venda" Width="140" Margin="0,8,0,0" Click="SimularVendaClick"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>
